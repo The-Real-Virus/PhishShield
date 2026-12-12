@@ -3,10 +3,10 @@
 
 ## Research Paper
 **"PhishShield: Manifest V3-optimized client-side phishing detection via transpiled random forest inference"**  
-Published in *Applied Soft Computing* (Elsevier)
+Published in *Applied Soft Computing* (Elsevier), [Applied Soft Computing, Volume 208, Article 116977]
 
 - **DOI:** https://doi.org/10.1016/j.asoc.2026.116977
-- **Free Access (50 Days):** [ScienceDirect Author Link](https://www.sciencedirect.com/science/article/pii/S1568494626024257?dgcid=coauthor)
+- **Free Access (50 Days):** [ScienceDirect Author Link](https://kwnsfk27.r.eu-west-1.awstrack.me/L0/https:%2F%2Fauthors.elsevier.com%2Fc%2F1oG4k5aecT12j1/1/010201a2668cdd6d-21cf0b4f-0037-42a9-8588-7be7607b8d0c-000000/Ca7Qx5-VFSaBIGryIUWEEEy8sws=473)
 - **Permanent Archive:** https://doi.org/10.5281/zenodo.25033579
 
 Running machine learning inside Chrome's Manifest V3 Service Workers comes with strict constraints: cloud APIs add latency and expose browsing data, while in-browser neural runtimes add megabytes of overhead. To solve this, we transpiled an offline-trained 16-feature Random Forest into 365 KB of pure, zero-dependency JavaScript via m2cgen, keeping all URL and DOM inspection local to the browser.
