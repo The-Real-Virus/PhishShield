@@ -1,12 +1,25 @@
-- Research Paper of This Project (Pre-Print) --> [PhishShield](https://dx.doi.org/10.2139/ssrn.6981428)
-- **Update:** *The paper is currently under second review. it has been improved since its initial submission, but the preprint posted by the journal is the first/initial version.*  
-
-# 🛡️PhishShield🛡️  
+# 🛡️ PhishShield 🛡️
 #### AI/ML Powered Browser Extension
 
+## Research Paper
+**"PhishShield: Manifest V3-optimized client-side phishing detection via transpiled random forest inference"**  
+Published in *Applied Soft Computing* (Elsevier)
+
+- **DOI:** https://doi.org/10.1016/j.asoc.2026.116977
+- **Free Access (50 Days):** [ScienceDirect Author Link](https://www.sciencedirect.com/science/article/pii/S1568494626024257?dgcid=coauthor)
+- **Permanent Archive:** https://doi.org/10.5281/zenodo.25033579
+
+Running machine learning inside Chrome's Manifest V3 Service Workers comes with strict constraints: cloud APIs add latency and expose browsing data, while in-browser neural runtimes add megabytes of overhead. To solve this, we transpiled an offline-trained 16-feature Random Forest into 365 KB of pure, zero-dependency JavaScript via m2cgen, keeping all URL and DOM inspection local to the browser.
+
+**Key Highlights:**
+- Client-side phishing detector built for Chrome Manifest V3 Service Workers.
+- Transpiles a 16-feature Random Forest into 365 KB of pure, zero-dependency JavaScript via `m2cgen`.
+- Achieves 0.60 ms warm and 2.00 ms cold median browser inference latency.
+- Validated on 275k+ URLs (87.30% custom, 92.20% PhiUSIIL, 97.50% ISCX-2016).
+- Multi-layer triage reduces false positives by 59.3% on skewed browsing traffic.
+
 > [!IMPORTANT]
-> This is a Research based project, with a research paper (Currently Not Published) and With this Prototype.  
-> The folder "Development-Data-Process" contains all the necessary material used to develop V3.0. Initial Test/Trial Data was not Preserved or Archived.
+> The `Development-Data-Process` folder contains all the necessary material used to develop V3.0. Initial test/trial data was not preserved or archived.
 
 # How to Use ?
 1) Open Chrome and Click on Extention.  
